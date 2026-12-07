@@ -4,7 +4,7 @@ context:
   name: llama-cpp-python
   version: "0.3.38"
   # NOTE: VERIFY llama_cpp_version before merging!
-  llama_cpp_version: "12418"
+  llama_cpp_version: "12767"
 
 package:
   name: ${{ name|lower }}
